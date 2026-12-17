@@ -1,1 +1,2 @@
 Catalog module draft for lab 2 
+Sorting and filters roadmap 
